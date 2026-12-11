@@ -1,7 +1,7 @@
 [versions]
 pluginPublish = "2.2.1"
 axionRelease = "1.21.5"
-detekt = "2.0.0-alpha.7"
+detekt = "2.0.0-alpha.8"
 
 [plugins]
 pluginPublish = { id = "com.gradle.plugin-publish", version.ref = "pluginPublish" }
